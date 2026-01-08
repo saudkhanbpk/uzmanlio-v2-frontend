@@ -1,6 +1,5 @@
 # IDE and editors
 .idea/
-.vscode/
 
 # Dependencies
 node_modules/
@@ -27,11 +26,9 @@ build/
 dist/
 
 # Environment files
-.env
 env
 env/
 .env/
-.env*
 
 *token.json*
 *credentials.json*
@@ -79,3 +76,4 @@ agenthub/agents/youtube/db
 
 # Mobile development
 android-sdk/
+config.bat
